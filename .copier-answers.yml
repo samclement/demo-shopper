@@ -8,3 +8,5 @@ description: 'Demo: a worker that buys something from demo-shop every half minut
     so there is always some traffic'
 frontend: none
 kind: worker
+
+#copier updated
